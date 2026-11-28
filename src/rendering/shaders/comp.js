@@ -110,7 +110,9 @@ export default class CompShader {
                         if(invert != 0) ret = 1.0 - ret;`;
       fragShaderHeaderText = "";
     } else {
-      const shaderParts = ShaderUtils.getShaderParts(shaderText);
+      const shaderParts = ShaderUtils.getShaderParts(
+        ShaderUtils.applyHLSLMath(shaderText)
+      );
       fragShaderHeaderText = shaderParts[0];
       fragShaderText = shaderParts[1];
     }
