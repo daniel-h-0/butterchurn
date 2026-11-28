@@ -150,7 +150,7 @@ export default class CustomShape {
       #version 300 es
       precision ${this.floatPrecision} float;
       precision highp int;
-      precision mediump sampler2D;
+      precision highp sampler2D;
       uniform sampler2D uTexture;
       uniform float uTextured;
       in vec4 vColor;
@@ -199,7 +199,7 @@ export default class CustomShape {
       #version 300 es
       precision ${this.floatPrecision} float;
       precision highp int;
-      precision mediump sampler2D;
+      precision highp sampler2D;
       out vec4 fragColor;
       uniform vec4 uBorderColor;
       void main(void) {
